@@ -1,4 +1,8 @@
 
+https://upmostly.com/tutorials/how-to-use-the-usecontext-hook-in-react
+https://www.freecodecamp.org/forum/t/context-api-with-react-hooks-error-cannot-read-property-of-null-im-stuck/270565
+https://www.robinwieruch.de/react-state-usereducer-usestate-usecontext/
+
 validate React forms (with hooks) ----> ********
 https://medium.com/@fedecarg/hi-rajat-thanks-for-another-great-article-843f66eaa15a#--responses
 
