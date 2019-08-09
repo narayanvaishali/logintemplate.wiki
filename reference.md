@@ -1,3 +1,4 @@
+https://www.nearform.com/blog/forget-everything-you-learned-about-react-hooks-rock/
 
 https://upmostly.com/tutorials/how-to-use-the-usecontext-hook-in-react
 https://www.freecodecamp.org/forum/t/context-api-with-react-hooks-error-cannot-read-property-of-null-im-stuck/270565
